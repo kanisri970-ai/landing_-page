@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="LaunchPro – The ultimate marketing platform to build high-conversion landing pages, capture leads, and grow your business." />
+  <meta name="keywords" content="landing page, marketing, lead capture, conversion, digital marketing" />
+  <meta name="author" content="LaunchPro" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="LaunchPro – Convert Visitors Into Customers" />
+  <meta property="og:description" content="Build high-converting landing pages and grow your business." />
+  <meta property="og:type" content="website" />
+
+  <title>LaunchPro – Convert Visitors Into Customers</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION BAR
+  ============================================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="LaunchPro Home">
+        <div class="logo-icon" aria-hidden="true">L</div>
+        <span>Launch<strong>Pro</strong></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA Button -->
+      <a href="#lead-form" class="btn btn-primary nav-cta">Get Started Free</a>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#features" class="mobile-link">Features</a></li>
+        <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+        <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="#lead-form" class="btn btn-primary" style="display:block;text-align:center;margin-top:8px;">Get Started Free</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- =============================================
+       HERO SECTION
+  ============================================== -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container hero-container">
+      <!-- Hero Text -->
+      <div class="hero-text reveal">
+        <div class="hero-badge">🚀 Trusted by 10,000+ Marketers</div>
+        <h1 id="hero-heading">
+          Convert Visitors Into
+          <span class="gradient-text">Loyal Customers</span>
+        </h1>
+        <p class="hero-desc">
+          LaunchPro helps you build blazing-fast, high-conversion landing pages
+          that capture leads, drive sales, and grow your business — no coding required.
+        </p>
+        <div class="hero-buttons">
+          <a href="#lead-form" class="btn btn-primary btn-lg">
+            Get Started Free
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#features" class="btn btn-outline btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>10K+</strong><span>Active Users</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>98%</strong><span>Satisfaction</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>3×</strong><span>More Conversions</span></div>
+        </div>
+      </div>
+
+      <!-- Hero Illustration -->
+      <div class="hero-visual reveal">
+        <div class="hero-card-mock" aria-label="Product dashboard illustration">
+          <div class="mock-header">
+            <div class="mock-dot red"></div>
+            <div class="mock-dot yellow"></div>
+            <div class="mock-dot green"></div>
+            <span class="mock-url">launchpro.io/dashboard</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-chart-row">
+              <div class="mock-chart-label">Conversions</div>
+              <div class="mock-bar-wrap"><div class="mock-bar" style="width:82%"></div><span>82%</span></div>
+            </div>
+            <div class="mock-chart-row">
+              <div class="mock-chart-label">Leads</div>
+              <div class="mock-bar-wrap"><div class="mock-bar bar-2" style="width:67%"></div><span>67%</span></div>
+            </div>
+            <div class="mock-chart-row">
+              <div class="mock-chart-label">Traffic</div>
+              <div class="mock-bar-wrap"><div class="mock-bar bar-3" style="width:91%"></div><span>91%</span></div>
+            </div>
+            <div class="mock-metrics">
+              <div class="mock-metric"><div class="metric-val">4,219</div><div class="metric-lbl">Visitors</div></div>
+              <div class="mock-metric"><div class="metric-val">1,847</div><div class="metric-lbl">Leads</div></div>
+              <div class="mock-metric"><div class="metric-val">$12.4K</div><div class="metric-lbl">Revenue</div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating badges -->
+        <div class="float-badge float-1" aria-hidden="true">✅ 3× more leads</div>
+        <div class="float-badge float-2" aria-hidden="true">📈 +42% conversions</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FEATURES SECTION
+  ============================================== -->
+  <section class="features" id="features" aria-labelledby="features-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Features</div>
+        <h2 id="features-heading">Everything You Need to Succeed</h2>
+        <p>Powerful tools designed to maximise your marketing performance and ROI.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <!-- Feature Card 1 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Drag & Drop Builder</h3>
+          <p>Build stunning pages visually without writing a single line of code. Pixel-perfect results every time.</p>
+        </article>
+
+        <!-- Feature Card 2 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Real-Time Analytics</h3>
+          <p>Track conversions, heatmaps, and user behaviour in real time. Make data-driven decisions instantly.</p>
+        </article>
+
+        <!-- Feature Card 3 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>SSL & Security</h3>
+          <p>Every page is protected with enterprise-grade SSL, fraud detection, and GDPR-compliant data handling.</p>
+        </article>
+
+        <!-- Feature Card 4 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <h3>Mobile Optimised</h3>
+          <p>All templates are fully responsive and look stunning on every device — phones, tablets, and desktops.</p>
+        </article>
+
+        <!-- Feature Card 5 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>CRM Integration</h3>
+          <p>Seamlessly sync leads to HubSpot, Salesforce, Mailchimp, and 100+ tools via Zapier or native API.</p>
+        </article>
+
+        <!-- Feature Card 6 -->
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>A/B Testing</h3>
+          <p>Run split tests across headlines, CTAs, and layouts. Automatically serve the winning variant to visitors.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       ABOUT / STATS SECTION
+  ============================================== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container about-container">
+
+      <div class="about-text reveal">
+        <div class="section-badge">About Us</div>
+        <h2 id="about-heading">Built for Marketers, by Marketers</h2>
+        <p>
+          LaunchPro was founded in 2019 with one mission: make professional-grade
+          marketing tools accessible to every business, regardless of size or budget.
+          From solopreneurs to Fortune 500 teams, we power the pages that power growth.
+        </p>
+        <p>
+          Our platform combines an intuitive no-code builder with enterprise analytics,
+          giving you the speed of a startup and the power of an agency — all in one place.
+        </p>
+        <a href="#lead-form" class="btn btn-primary">Start for Free</a>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="stat-number" data-target="10000">0</div>
+          <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="50000">0</div>
+          <div class="stat-label">Pages Published</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">% Satisfaction</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="120">0</div>
+          <div class="stat-label">Countries Served</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       TESTIMONIALS SECTION
+  ============================================== -->
+  <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Testimonials</div>
+        <h2 id="testimonials-heading">Loved by Thousands of Marketers</h2>
+        <p>Real stories from real customers who grew their businesses with LaunchPro.</p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "LaunchPro doubled our lead generation in just 30 days. The builder is intuitive, the analytics are insightful, and the support team is incredible. Highly recommended for any marketer."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">SR</div>
+            <div>
+              <strong>Sarah Reynolds</strong>
+              <span>Head of Marketing, TechNova Inc.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "We switched from a custom-built solution to LaunchPro and never looked back. Our conversion rate jumped from 2.1% to 6.8% within the first month. Game-changing platform."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av-2" aria-hidden="true">MK</div>
+            <div>
+              <strong>Marcus Kim</strong>
+              <span>CEO, GrowthStack Agency</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "The A/B testing and real-time analytics are worth the subscription alone. LaunchPro's interface is clean, fast, and incredibly easy to use even for non-technical team members."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av-3" aria-hidden="true">PL</div>
+            <div>
+              <strong>Priya Lakshmi</strong>
+              <span>Digital Strategist, BrightSpark Co.</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       PRICING SECTION
+  ============================================== -->
+  <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Pricing</div>
+        <h2 id="pricing-heading">Simple, Transparent Pricing</h2>
+        <p>No hidden fees. Cancel anytime. Start free today.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Basic Plan -->
+        <article class="pricing-card reveal">
+          <div class="plan-name">Basic</div>
+          <div class="plan-price"><span class="currency">$</span>0<span class="period">/mo</span></div>
+          <p class="plan-tagline">Perfect for individuals getting started.</p>
+          <ul class="plan-features" role="list">
+            <li><span class="check" aria-hidden="true">✓</span> 3 Landing Pages</li>
+            <li><span class="check" aria-hidden="true">✓</span> 500 Leads/month</li>
+            <li><span class="check" aria-hidden="true">✓</span> Basic Analytics</li>
+            <li><span class="check" aria-hidden="true">✓</span> SSL Certificate</li>
+            <li class="disabled"><span aria-hidden="true">✗</span> A/B Testing</li>
+            <li class="disabled"><span aria-hidden="true">✗</span> CRM Integration</li>
+            <li class="disabled"><span aria-hidden="true">✗</span> Priority Support</li>
+          </ul>
+          <a href="#lead-form" class="btn btn-outline btn-block">Get Started</a>
+        </article>
+
+        <!-- Standard Plan (Featured) -->
+        <article class="pricing-card featured reveal">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Standard</div>
+          <div class="plan-price"><span class="currency">$</span>29<span class="period">/mo</span></div>
+          <p class="plan-tagline">Ideal for growing teams and businesses.</p>
+          <ul class="plan-features" role="list">
+            <li><span class="check" aria-hidden="true">✓</span> 20 Landing Pages</li>
+            <li><span class="check" aria-hidden="true">✓</span> 5,000 Leads/month</li>
+            <li><span class="check" aria-hidden="true">✓</span> Advanced Analytics</li>
+            <li><span class="check" aria-hidden="true">✓</span> SSL Certificate</li>
+            <li><span class="check" aria-hidden="true">✓</span> A/B Testing</li>
+            <li><span class="check" aria-hidden="true">✓</span> CRM Integration</li>
+            <li class="disabled"><span aria-hidden="true">✗</span> Priority Support</li>
+          </ul>
+          <a href="#lead-form" class="btn btn-primary btn-block">Get Started</a>
+        </article>
+
+        <!-- Premium Plan -->
+        <article class="pricing-card reveal">
+          <div class="plan-name">Premium</div>
+          <div class="plan-price"><span class="currency">$</span>79<span class="period">/mo</span></div>
+          <p class="plan-tagline">For enterprises that need maximum power.</p>
+          <ul class="plan-features" role="list">
+            <li><span class="check" aria-hidden="true">✓</span> Unlimited Pages</li>
+            <li><span class="check" aria-hidden="true">✓</span> Unlimited Leads</li>
+            <li><span class="check" aria-hidden="true">✓</span> Real-Time Analytics</li>
+            <li><span class="check" aria-hidden="true">✓</span> SSL Certificate</li>
+            <li><span class="check" aria-hidden="true">✓</span> A/B Testing</li>
+            <li><span class="check" aria-hidden="true">✓</span> CRM Integration</li>
+            <li><span class="check" aria-hidden="true">✓</span> 24/7 Priority Support</li>
+          </ul>
+          <a href="#lead-form" class="btn btn-outline btn-block">Get Started</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       LEAD CAPTURE FORM
+  ============================================== -->
+  <section class="lead-form-section" id="lead-form" aria-labelledby="form-heading">
+    <div class="container">
+      <div class="form-wrapper reveal">
+        <div class="form-left">
+          <div class="section-badge light">Free Trial</div>
+          <h2 id="form-heading">Start Your Free Trial Today</h2>
+          <p>Join 10,000+ marketers. No credit card required. Cancel anytime.</p>
+          <ul class="form-perks" role="list">
+            <li>✅ 14-day free trial</li>
+            <li>✅ No credit card needed</li>
+            <li>✅ Full feature access</li>
+            <li>✅ Cancel anytime</li>
+          </ul>
+        </div>
+
+        <div class="form-right">
+          <form id="contactForm" class="contact-form" novalidate aria-label="Lead capture form">
+
+            <!-- Name Field -->
+            <div class="form-group">
+              <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. John Smith" autocomplete="name" aria-required="true" />
+              <span class="error-msg" id="name-error" role="alert"></span>
+            </div>
+
+            <!-- Email Field -->
+            <div class="form-group">
+              <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" aria-required="true" />
+              <span class="error-msg" id="email-error" role="alert"></span>
+            </div>
+
+            <!-- Phone Field -->
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" aria-required="true" />
+              <span class="error-msg" id="phone-error" role="alert"></span>
+            </div>
+
+            <!-- Message Field -->
+            <div class="form-group">
+              <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your marketing goals..." aria-required="true"></textarea>
+              <span class="error-msg" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-btn">
+              Send Message
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <!-- Success Message -->
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              🎉 Thank you! We'll be in touch within 24 hours.
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FAQ SECTION
+  ============================================== -->
+  <section class="faq" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">FAQ</div>
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p>Everything you need to know before getting started.</p>
+      </div>
+
+      <div class="faq-list reveal" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            Do I need coding skills to use LaunchPro?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Not at all! LaunchPro is designed for non-technical marketers. Our drag-and-drop builder lets you create professional landing pages in minutes without writing any code.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            Can I cancel my subscription anytime?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, absolutely. You can cancel your subscription at any time with no questions asked. You'll retain access until the end of your current billing period.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            Is there a free trial available?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We offer a full-featured 14-day free trial on all plans. No credit card required. You can explore every feature before deciding to upgrade.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            How does A/B testing work?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can create multiple versions of a page — varying the headline, CTA, images, or layout. LaunchPro automatically splits traffic between variants and identifies the top performer using statistical significance.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            Which CRMs and tools does LaunchPro integrate with?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We integrate natively with HubSpot, Salesforce, Mailchimp, ActiveCampaign, and Zapier (which unlocks 5,000+ other apps). All integrations are available on Standard and Premium plans.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false">
+            Is my data secure?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Security is our top priority. All data is encrypted at rest and in transit using AES-256 and TLS 1.3. We are GDPR-compliant, SOC 2 Type II certified, and conduct regular third-party security audits.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       CONTACT SECTION
+  ============================================== -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Contact</div>
+        <h2 id="contact-heading">Get in Touch</h2>
+        <p>We're here to help. Reach out through any channel below.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <article class="contact-card reveal">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Address</h3>
+          <p>42 Innovation Street, Tech Park,<br>Bengaluru, Karnataka – 560001, India</p>
+        </article>
+
+        <article class="contact-card reveal">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p><a href="mailto:hello@launchpro.io">hello@launchpro.io</a><br><a href="mailto:support@launchpro.io">support@launchpro.io</a></p>
+        </article>
+
+        <article class="contact-card reveal">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.7 16.92z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <p><a href="tel:+918001234567">+91 800 123 4567</a><br>Mon – Fri, 9 AM – 6 PM IST</p>
+        </article>
+
+      </div>
+
+      <!-- Social Media -->
+      <div class="social-row reveal">
+        <p>Follow us:</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#fff"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-light" aria-label="LaunchPro Home">
+          <div class="logo-icon" aria-hidden="true">L</div>
+          <span>Launch<strong>Pro</strong></span>
+        </a>
+        <p>The fastest way to build high-converting landing pages and grow your business.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <nav class="footer-col" aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <!-- Resources -->
+      <nav class="footer-col" aria-label="Resources">
+        <h4>Resources</h4>
+        <ul role="list">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">API Reference</a></li>
+        </ul>
+      </nav>
+
+      <!-- Legal -->
+      <nav class="footer-col" aria-label="Legal">
+        <h4>Legal</h4>
+        <ul role="list">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">GDPR</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 LaunchPro. All rights reserved. Built with ❤️ for the RISE Internship — Web Development Project.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
